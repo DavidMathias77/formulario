@@ -1,5 +1,6 @@
 body{
-    background-color: rgb(235, 241, 255);
+    background: linear-gradient(to right, rgb(125, 188, 255), rgb(117, 161, 255));
+
 }
 
 h1{
@@ -7,6 +8,8 @@ h1{
     text-align: center;
     margin-top: 50px;
     font-family: Arial, Helvetica, sans-serif;
+    
+    
 }
 
 input{
@@ -17,6 +20,7 @@ input{
     font-size: 16px;
     border: 1px solid rgb(0, 0, 0);
     border-radius: 10px;
+
 }
 
 button{
@@ -32,4 +36,5 @@ button{
     border: 1px solid rgb(0, 0, 0);
     border-radius: 10px;
     font-family: Arial, Helvetica, sans-serif;
+
 }
